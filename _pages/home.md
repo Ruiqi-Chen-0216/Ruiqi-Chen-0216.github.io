@@ -45,6 +45,7 @@ I am Ruiqi Chen, a Ph.D. student in [Computer Science and Engineering](https://c
 My research focuses on building and evaluating AI models and systems that align with human knowledge, goals, and values. More broadly, I am interested in how AI systems can better understand what people know, need, and care about, from <button class="research-topic-link" type="button" data-filter="agent" aria-pressed="false">agentic data systems</button> and <button class="research-topic-link" type="button" data-filter="benchmark" aria-pressed="false">multimodal benchmarks</button> to <button class="research-topic-link" type="button" data-filter="embodied-ai" aria-pressed="false">embodied</button> and <button class="research-topic-link" type="button" data-filter="human-ai" aria-pressed="false">human-AI applications</button>.
 
 # 🔥 News
+- *2026.12*: &nbsp;🎮🎮 Excited to share ***Recreate-AAA***, an open-source agent pipeline that turns any AAA gameplay video into a playable browser game! Check out the [project page](https://recreate-aaa.github.io/) and [code](https://github.com/Recreate-AAA/Recreate-AAA).
 - *2026.08*: &nbsp;🎉🎉 Our paper ***DAB***, a benchmark for data agents, has been accepted to the **EMNLP 2026 main conference**!
 - *2026.02*: &nbsp;🎉🎉 Our paper ***CapNav*** has been accepted to CVPR 2026! Proud to be co-first author on my first CVPR paper.
 - *2025.09*: &nbsp;🎉🎉 My research paper developed at UC Berkeley under the supervision of Prof. Aditya Parameswaran has been accepted to CIDR 2026!

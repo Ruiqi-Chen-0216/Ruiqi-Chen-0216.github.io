@@ -1,3 +1,30 @@
+- title: "Recreate-AAA: Turn a Gameplay Video into a Playable Browser Game"
+  badge: "Project"
+  image: "images/RecreateAAA.jpg"
+  categories:
+    - agent
+  authors: |
+    [Weijia Zhang](https://charliedreemur.github.io/)<sup>*</sup>,
+    Runkun Chen<sup>*</sup>,
+    Wayne Chi<sup>*</sup>,
+    Tianyi Zhang,
+    Zeyi Liu,
+    Tianyi Ma,
+    Yinting Chen,
+    [Shuheng Cao](https://scholar.google.com/citations?user=2Xf3HGEAAAAJ&hl=en),
+    Haozhe Wang,
+    Kunlun Zhu,
+    Hongyi Du,
+    **Ruiqi Chen**,
+    Seth Karten,
+    Junbo Zou,
+    Xuan Zhang,
+    [Weihao Xuan](https://weihaoxuan.com/),
+    [Yunze Xiao](https://algoroxyolo.github.io/),
+    Juanxi Tian
+  venue: '*Open-source Project*'
+  links: '[Website](https://recreate-aaa.github.io/) \| [Github](https://github.com/Recreate-AAA/Recreate-AAA) \| [Announcement](https://x.com/CharlieDreemur/status/2127810010839163285)'
+
 - title: "AidWalk: Benchmarking Aid-Aware Egocentric Video Understanding for Blind and Low-Vision Travelers"
   hidden: true
   badge: "Arxiv"
