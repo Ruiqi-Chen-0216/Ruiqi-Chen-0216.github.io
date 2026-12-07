@@ -612,6 +612,9 @@ $scroll_offset : 2em;
 
         // Small tag under the venue, e.g. "Co-first author is my mentee"
         p.pub-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
             margin: 0.35rem 0 0;
         }
 

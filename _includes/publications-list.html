@@ -32,8 +32,8 @@
 {{ pub.authors }}
 
 {{ pub.venue }}
-{% if pub.mentee %}
-<p class="pub-tags"><span class="pub-tag pub-tag--mentee">Co-first author is my mentee</span></p>
+{% if pub.mentee or pub.tag %}
+<p class="pub-tags">{% if pub.mentee %}<span class="pub-tag pub-tag--mentee">Co-first author is my mentee</span>{% endif %}{% if pub.tag %}<span class="pub-tag">{{ pub.tag }}</span>{% endif %}</p>
 {% endif %}
 {{ pub.links }}
 

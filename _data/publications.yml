@@ -1,3 +1,23 @@
+- title: "3DGameAgentBench: Benchmarking Coding Agents on Iterative Game Development"
+  badge: "Project"
+  tag: "† Core contributor (13 of 70+ authors)"
+  categories:
+    - benchmark
+    - agent
+  authors: |
+    Yuanhang Xiao<sup>*</sup>,
+    [Weijia Zhang](https://charliedreemur.github.io/)<sup>*</sup>,
+    Runkun Chen,
+    **Ruiqi Chen**<sup>†</sup>,
+    Liyang Li,
+    Zetao Lian<sup>†</sup>,
+    Huanxuan Liao<sup>†</sup>,
+    Honglin Lin<sup>†</sup>,
+    Shuo Lu<sup>†</sup>,
+    et al.
+  venue: '*Project · Paper coming soon*'
+  links: '[Website](https://3dgameagentbench.github.io/) \| [Github](https://github.com/3DGameAgentBench)'
+
 - title: "Recreate-AAA: Turn a Gameplay Video into a Playable Browser Game"
   badge: "Project"
   image: "images/RecreateAAA.jpg"
