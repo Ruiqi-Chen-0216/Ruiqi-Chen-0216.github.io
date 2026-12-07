@@ -1,3 +1,22 @@
+- title: "Medical Image Segmentation Is Now Just Another Coding Task"
+  badge: "Arxiv"
+  image: "images/MedAgent.png"
+  mentee: true
+  categories:
+    - agent
+  authors: |
+    [Shuheng Cao](https://scholar.google.com/citations?user=2Xf3HGEAAAAJ&hl=en)<sup>*</sup>,
+    **Ruiqi Chen**<sup>*</sup>,
+    [Qizhen Lan](https://lanqz7766.github.io/),
+    Edward Wang,
+    Xiyun Hu,
+    Yilei Wang,
+    Juqy Chen,
+    Weilin Huang,
+    [Anhong Guo](https://guoanhong.com/)
+  venue: '*Preprint*'
+  links: '[Paper](https://arxiv.org/abs/2611.31673)'
+
 - title: "3DGameAgentBench: Benchmarking Coding Agents on Iterative Game Development"
   badge: "Project"
   tag: "† Core contributor (12 of 78 authors)"
@@ -70,25 +89,6 @@
     [Rainer Stiefelhagen](https://scholar.google.com/citations?user=SFCOJxMAAAAJ&hl=en)
   venue: '*Preprint*'
   links: 'Paper coming soon.'
-
-- title: "Medical Image Segmentation Is Now Just Another Coding Task"
-  badge: "Arxiv"
-  image: "images/MedAgent.png"
-  mentee: true
-  categories:
-    - agent
-  authors: |
-    [Shuheng Cao](https://scholar.google.com/citations?user=2Xf3HGEAAAAJ&hl=en)<sup>*</sup>,
-    **Ruiqi Chen**<sup>*</sup>,
-    [Qizhen Lan](https://lanqz7766.github.io/),
-    Edward Wang,
-    Xiyun Hu,
-    Yilei Wang,
-    Juqy Chen,
-    Weilin Huang,
-    [Anhong Guo](https://guoanhong.com/)
-  venue: '*Preprint*'
-  links: '[Paper](https://arxiv.org/abs/2611.31673)'
 
 - title: "Say Something Else? Cover Stories Can Look Complete While Supporting the Wrong Action"
   badge: "Arxiv"
