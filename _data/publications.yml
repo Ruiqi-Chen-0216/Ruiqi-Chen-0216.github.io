@@ -141,7 +141,7 @@
 
 - title: "PAVER: Turning Multi-LLM Agreement into Higher-Yield Biomedical Review Queues"
   badge: "Arxiv"
-  image: "images/BeyondAgreement.png"
+  image: "images/PAVER.png"
   mentee: true
   categories:
     - benchmark
@@ -156,7 +156,7 @@
     Edward Wang,
     [Yunze Xiao](https://algoroxyolo.github.io/)
   venue: '*Preprint*'
-  links: '[Paper](https://arxiv.org/abs/2605.30826)'
+  links: '[Paper](https://arxiv.org/abs/2612.33629)'
 
 - title: "Can AI Agents Answer Your Data Questions? A Benchmark for Data Agents"
   badge: "EMNLP 2026"
