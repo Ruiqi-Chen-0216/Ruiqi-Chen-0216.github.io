@@ -17,25 +17,27 @@
   venue: '*Preprint*'
   links: '[Paper](https://arxiv.org/abs/2611.31673)'
 
-- title: "3DGameAgentBench: Benchmarking Coding Agents on Iterative Game Development"
-  badge: "Project"
-  tag: "† Core contributor (12 of 82 authors)"
+- title: "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"
+  badge: "Arxiv"
+  image: "images/3DGameAgentBench.jpg"
+  tag: "† Core contributor (13 of 93 authors)"
   categories:
     - benchmark
     - agent
   authors: |
     Yuanhang Xiao<sup>*</sup>,
     [Weijia Zhang](https://charliedreemur.github.io/)<sup>*</sup>,
-    Runkun Chen,
-    **Ruiqi Chen**<sup>†</sup>,
-    Liyang Li,
+    Qiyi Wang<sup>*</sup>,
+    Dongming Zhang<sup>†</sup>,
     Zetao Lian<sup>†</sup>,
-    Huanxuan Liao<sup>†</sup>,
+    **Ruiqi Chen**<sup>†</sup>,
+    Yuhang Tian<sup>†</sup>,
+    Haotian Ren<sup>†</sup>,
     Honglin Lin<sup>†</sup>,
-    Shuo Lu<sup>†</sup>,
+    Huanxuan Liao<sup>†</sup>,
     et al.
-  venue: '*Project · Paper coming soon*'
-  links: '[Website](https://3dgameagentbench.github.io/) \| [Github](https://github.com/3DGameAgentBench)'
+  venue: '*Preprint*'
+  links: '[Paper (PDF)](papers/3DGameAgentBench_official.pdf) \| [Website](https://3dgameagentbench.github.io/) \| [Github](https://github.com/3DGameAgentBench)'
 
 - title: "Recreate-AAA: Turn a Gameplay Video into a Playable Browser Game"
   badge: "Project"
