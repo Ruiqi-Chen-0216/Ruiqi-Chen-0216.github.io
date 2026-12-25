@@ -13,9 +13,13 @@
 <article class="paper-box">
 <div class="paper-box-image">
   {% if pub.image %}
-  <button class="paper-figure" type="button" data-paper-title="{{ pub.title | escape }}" aria-label="Preview figure for {{ pub.title | escape }}" title="Preview paper figure">
+  <button class="paper-figure{% if pub.video %} paper-figure--video{% endif %}" type="button" data-paper-title="{{ pub.title | escape }}" aria-label="Preview figure for {{ pub.title | escape }}" title="Preview paper figure">
     <span class="badge">{{ pub.badge }}</span>
     <img src="{{ pub.image }}" alt="{{ pub.title | escape }}" loading="lazy" decoding="async">
+    {% if pub.video %}
+    <video class="paper-figure__video" src="{{ pub.video }}" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+    <span class="paper-video-hint" aria-hidden="true"><i class="fas fa-play"></i></span>
+    {% endif %}
     <span class="paper-zoom-hint" aria-hidden="true"><i class="fas fa-search-plus"></i></span>
   </button>
   {% else %}

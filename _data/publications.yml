@@ -20,6 +20,7 @@
 - title: "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements"
   badge: "Arxiv"
   image: "images/3DGameAgentBench.jpg"
+  video: "images/3DGameAgentBench.mp4"
   tag: "† Core contributor (13 of 93 authors)"
   categories:
     - benchmark

@@ -552,6 +552,65 @@ $scroll_offset : 2em;
         transition: transform 0.18s ease;
     }
 
+    // Optional hover preview (`video:` in publications.yml), stacked exactly over the thumbnail.
+    // paper-video.js fetches and plays it on hover; until then the still image shows through.
+    .paper-figure__video {
+        position: absolute;
+        top: 0.35rem;
+        left: 0.35rem;
+        width: calc(100% - 0.7rem);
+        height: calc(100% - 0.7rem);
+        box-sizing: border-box;
+        border: 1px solid rgba($info-color, 0.12);
+        border-radius: 5px;
+        background: #fff;
+        object-fit: contain;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.28s ease, transform 0.18s ease;
+    }
+
+    .paper-figure.is-playing .paper-figure__video {
+        opacity: 1;
+    }
+
+    .paper-figure:hover .paper-figure__video,
+    .paper-figure:focus-visible .paper-figure__video {
+        transform: scale(1.018);
+    }
+
+    // Small "this one moves" marker; only shown once the script has enabled hover preview.
+    .paper-video-hint {
+        display: none;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        bottom: 0.55rem;
+        left: 0.55rem;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: rgba($info-color, 0.9);
+        box-shadow: 0 3px 8px rgba($info-color, 0.2);
+        color: #fff;
+        font-size: 0.5rem;
+        line-height: 1;
+        transition: opacity 0.2s ease;
+
+        // The play triangle's visual centre sits left of its box centre.
+        i {
+            margin-left: 2px;
+        }
+    }
+
+    .paper-figure.is-video-enabled .paper-video-hint {
+        display: inline-flex;
+    }
+
+    .paper-figure.is-playing .paper-video-hint {
+        opacity: 0;
+    }
+
     // Papers without an image yet: same footprint as a figure, but quiet and not zoomable.
     .paper-figure--empty {
         cursor: default;
@@ -740,6 +799,11 @@ $scroll_offset : 2em;
         .paper-box-image img,
         .paper-figure__placeholder {
             height: 142px;
+        }
+
+        // The side-by-side thumbnail is close to 16:9, so the clip can fill it edge to edge.
+        .paper-figure__video {
+            object-fit: cover;
         }
     }
 }
