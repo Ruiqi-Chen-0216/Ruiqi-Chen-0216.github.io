@@ -37,7 +37,7 @@
     Honglin Lin<sup>†</sup>,
     et al.
   venue: '*Preprint*'
-  links: '[Paper](https://arxiv.org/abs/2612.41291) \| [Website](https://3dgameagentbench.github.io/) \| [Github](https://github.com/3DGameAgentBench)'
+  links: '[Paper](https://arxiv.org/abs/2612.41291) \| [Github](https://github.com/suyoumo/3DGameAgentBench) \| [Hugging Face](https://huggingface.co/papers/2612.41291) \| [Website](https://3dgameagentbench.github.io/) \| [Arena](https://suyoumo.github.io/3DGameAgentBench_Guess_Arena_latest_publish/#/)'
 
 - title: "Recreate-AAA: Turn a Gameplay Video into a Playable Browser Game"
   badge: "Project"
