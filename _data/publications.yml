@@ -32,12 +32,12 @@
     Zetao Lian<sup>†</sup>,
     **Ruiqi Chen**<sup>†</sup>,
     Yuhang Tian<sup>†</sup>,
+    Haozhe Wang<sup>†</sup>,
     Haotian Ren<sup>†</sup>,
     Honglin Lin<sup>†</sup>,
-    Huanxuan Liao<sup>†</sup>,
     et al.
   venue: '*Preprint*'
-  links: '[Paper (PDF)](papers/3DGameAgentBench_official.pdf) \| [Website](https://3dgameagentbench.github.io/) \| [Github](https://github.com/3DGameAgentBench)'
+  links: '[Paper](https://arxiv.org/abs/2612.41291) \| [Website](https://3dgameagentbench.github.io/) \| [Github](https://github.com/3DGameAgentBench)'
 
 - title: "Recreate-AAA: Turn a Gameplay Video into a Playable Browser Game"
   badge: "Project"
