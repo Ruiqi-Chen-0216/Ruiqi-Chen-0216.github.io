@@ -13,7 +13,7 @@
 <article class="paper-box">
 <div class="paper-box-image">
   {% if pub.image %}
-  <button class="paper-figure{% if pub.video %} paper-figure--video{% endif %}" type="button" data-paper-title="{{ pub.title | escape }}" aria-label="Preview figure for {{ pub.title | escape }}" title="Preview paper figure">
+  <button class="paper-figure{% if pub.video %} paper-figure--video{% endif %}" type="button" data-paper-title="{{ pub.title | escape }}"{% if pub.video %} data-paper-video="{{ pub.video_hd | default: pub.video }}"{% endif %} aria-label="Preview figure for {{ pub.title | escape }}" title="Preview paper figure">
     <span class="badge">{{ pub.badge }}</span>
     <img src="{{ pub.image }}" alt="{{ pub.title | escape }}" loading="lazy" decoding="async">
     {% if pub.video %}
@@ -53,7 +53,14 @@
     <button class="paper-lightbox__close" type="button" aria-label="Close figure preview" title="Close">
       <i class="fas fa-times" aria-hidden="true"></i>
     </button>
-    <img class="paper-lightbox__image" src="" alt="">
+    <div class="paper-lightbox__modes" role="group" aria-label="Show figure or video" hidden>
+      <button class="paper-lightbox__mode is-active" type="button" data-mode="figure" aria-pressed="true"><i class="fas fa-image" aria-hidden="true"></i><span>Figure</span></button>
+      <button class="paper-lightbox__mode" type="button" data-mode="video" aria-pressed="false"><i class="fas fa-play" aria-hidden="true"></i><span>Video</span></button>
+    </div>
+    <div class="paper-lightbox__stage">
+      <img class="paper-lightbox__image" src="" alt="">
+      <video class="paper-lightbox__video" controls loop playsinline preload="none" hidden></video>
+    </div>
     <p class="paper-lightbox__title" id="paper-lightbox-title"></p>
   </div>
 </dialog>

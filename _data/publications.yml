@@ -21,6 +21,7 @@
   badge: "Arxiv"
   image: "images/3DGameAgentBench.jpg"
   video: "images/3DGameAgentBench.mp4"
+  video_hd: "images/3DGameAgentBench_hd.mp4"
   tag: "† Core contributor (13 of 93 authors)"
   categories:
     - benchmark
@@ -43,6 +44,8 @@
 - title: "Recreate-AAA: Turn a Gameplay Video into a Playable Browser Game"
   badge: "Project"
   image: "images/RecreateAAA.jpg"
+  video: "images/RecreateAAA.mp4"
+  video_hd: "images/RecreateAAA_hd.mp4"
   categories:
     - agent
   authors: |

@@ -1,6 +1,7 @@
 // Hover preview for publication thumbnails that set `video:` in _data/publications.yml.
 // The still image stays in place; the clip is fetched on first hover, fades in once it is
 // actually playing, and pauses (keeping its position) when the pointer or focus leaves.
+// Clicking still opens the lightbox, which can carry on with the video (paper-lightbox.js).
 (() => {
   const figures = Array.from(document.querySelectorAll(".paper-figure--video"));
 
@@ -19,6 +20,14 @@
 
   // Ignore the pointer merely passing over the thumbnail while scrolling.
   const HOVER_INTENT_MS = 120;
+
+  // Keyboard focus only counts when the visitor tabbed onto the thumbnail. Focus handed back
+  // by the lightbox when it closes (Esc, close button) must not start playback by itself.
+  let tabbedAt = -Infinity;
+
+  document.addEventListener("keydown", (event) => {
+    tabbedAt = event.key === "Tab" ? performance.now() : -Infinity;
+  }, true);
 
   function isFocusVisible(element) {
     try {
@@ -41,7 +50,6 @@
     let timer = 0;
 
     video.muted = true;
-    figure.classList.add("is-video-enabled");
 
     function reveal() {
       if (wanted && !video.paused && !video.seeking) {
@@ -91,7 +99,7 @@
     });
 
     figure.addEventListener("focus", () => {
-      focused = isFocusVisible(figure);
+      focused = performance.now() - tabbedAt < 1000 && isFocusVisible(figure);
       update();
     });
 
@@ -110,7 +118,7 @@
     video.addEventListener("playing", reveal);
     video.addEventListener("seeked", reveal);
     video.addEventListener("error", () => {
-      figure.classList.remove("is-video-enabled", "is-playing");
+      figure.classList.remove("is-playing");
     });
   });
 })();
