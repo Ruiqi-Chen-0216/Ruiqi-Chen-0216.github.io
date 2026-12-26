@@ -23,6 +23,7 @@
   video: "images/3DGameAgentBench.mp4"
   video_hd: "images/3DGameAgentBench_hd.mp4"
   tag: "† Core contributor (13 of 93 authors)"
+  award: "🏆 #1 on Hugging Face Daily Papers"
   categories:
     - benchmark
     - agent
