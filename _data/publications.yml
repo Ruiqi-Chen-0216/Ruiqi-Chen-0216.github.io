@@ -103,13 +103,14 @@
   categories:
     - reliable-ai
   authors: |
-    [Yunze Xiao](https://algoroxyolo.github.io/)<sup>*</sup>,
-    **Ruiqi Chen**<sup>*</sup>,
+    **Ruiqi Chen**,
     Wenkai Li,
     Xiaoyuan Wu,
+    [Weijia Zhang](https://charliedreemur.github.io/),
+    [Shuheng Cao](https://scholar.google.com/citations?user=2Xf3HGEAAAAJ&hl=en),
+    Lionel Z. WANG,
     Yueqi Song,
-    Lionel Z. Wang,
-    [Weihao Xuan](https://weihaoxuan.com/)
+    [Yunze Xiao](https://algoroxyolo.github.io/)
   venue: '*Preprint*'
   links: 'Paper coming soon.'
 
